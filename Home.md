@@ -1,12 +1,12 @@
 ###Install
 
-> ./configure
-> make
-> sudo make install
+    ./configure
+    make
+    sudo make install
 
 ###Releases
 
 ###Contributing
 
-> autoreconf -vi
+    autoreconf -vi
 
